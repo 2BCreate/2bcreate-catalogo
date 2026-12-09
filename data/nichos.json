@@ -1,0 +1,32 @@
+[
+  {
+    "id": "geek",
+    "nome": "Geek",
+    "icone": "✦"
+  },
+  {
+    "id": "tatico",
+    "nome": "Tático",
+    "icone": "◈"
+  },
+  {
+    "id": "setup",
+    "nome": "Setup",
+    "icone": "▣"
+  },
+  {
+    "id": "itens-carros",
+    "nome": "Itens para carros",
+    "icone": "⚙"
+  },
+  {
+    "id": "carros",
+    "nome": "Carros",
+    "icone": "🏎"
+  },
+  {
+    "id": "games",
+    "nome": "Games",
+    "icone": "🎮"
+  }
+]
