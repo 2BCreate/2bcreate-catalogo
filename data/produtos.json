@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "id": "gengar-pokemon",
+    "nome": "Gengar - Pokemon",
+    "nicho": "Geek",
+    "preco": 59.9,
+    "precoFormatado": "R$ 59,90",
+    "descricao": "Traga o universo Pokémon para sua coleção! Produzido em impressão 3D com material PLA, este Gengar de 15 cm de altura possui um visual incrível e cheio de personalidade. Perfeito para decorar seu setup, estante ou presentear alguém especial. Uma peça indispensável para você que é fã de Pokémon! 💜",
+    "imagem": "gengar-pokemon.webp",
+    "destaque": true
+  }
+]
