@@ -28,5 +28,15 @@
     "id": "games",
     "nome": "Games",
     "icone": "🎮"
+  },
+  {
+    "id": "decoracoes",
+    "nome": "Decorações",
+    "icone": "🏡"
+  },
+  {
+    "id": "religiosos",
+    "nome": "Religiosos",
+    "icone": "🙏"
   }
 ]
