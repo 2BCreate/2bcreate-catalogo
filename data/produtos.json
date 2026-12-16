@@ -52,7 +52,11 @@
     "preco": 24.9,
     "descricao": "Suporte Duplo para Controles Xbox – Impressão 3D\n\nDeixe seu setup ainda mais bonito e organizado! Produzido em impressão 3D, este suporte possui um design moderno e elegante, com espaço para acomodar dois controles e o símbolo do Xbox em destaque.\n\nUm acessório indispensável para você que busca praticidade, organização e estilo no seu espaço gamer! 🎮💚\n\nControles não inclusos.",
     "destaque": true,
-    "foto": "suporte-duplo-controles-xbox.webp"
+    "foto": "suporte-duplo-controles-xbox.webp",
+    "fotos": [
+      "suporte-duplo-controles-xbox.webp",
+      "suporte-duplo-controles-xbox-2.webp"
+    ]
   },
   {
     "id": "vela-nossa-senhora-da-aparecida",
