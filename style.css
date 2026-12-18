@@ -22,3 +22,26 @@ header{gap:12px}header nav{margin-left:auto}.cart-open{display:flex;align-items:
 
 /* Campanha Natal 2026 */
 .natal-hero[hidden],#hero-original[hidden]{display:none!important}.natal-hero{display:flex;align-items:center;justify-content:space-between;gap:20px;overflow:hidden;padding:36px 40px;background:radial-gradient(ellipse at right,#164747,#101010 70%)}.natal-copy{flex:1;min-width:0}.natal-copy h1{font-size:clamp(28px,4vw,48px);margin:14px 0 4px}.natal-off{display:block;color:#00ffff;font-size:clamp(56px,9vw,112px);font-weight:900;line-height:1;letter-spacing:-.055em}.natal-copy h2{font-size:clamp(16px,2.4vw,26px);margin:10px 0}.natal-tree{width:36%;max-width:300px;flex:none}.natal-selo{display:table;background:#00c6c7;color:#080808;border-radius:5px;padding:4px 8px;font-size:12px;margin-bottom:6px}.natal-original{display:block;color:#aaa;font-size:15px;font-weight:400}.natal-valor{display:block}.produto .preco{margin-bottom:12px}@media(max-width:600px){.natal-hero{padding:24px 18px;gap:4px}.natal-tree{width:30%}.natal-off{font-size:clamp(36px,11vw,64px)}.natal-copy small{font-size:10px;letter-spacing:1px}.natal-copy h1{font-size:25px}.natal-copy h2{font-size:15px}}
+
+/* Tema sazonal: somente durante a campanha */
+.festive-lights,.festive-snow,.festive-hat{display:none}
+.tema-natal{background:radial-gradient(ellipse at top,#14251b 0,#080808 65%);background-attachment:fixed}
+.tema-natal .festive-lights{display:flex;justify-content:space-around;align-items:flex-start;height:22px;overflow:hidden;pointer-events:none;border-top:2px solid #34543d}
+.festive-lights i{position:relative;flex:0 0 8px;height:12px;border-radius:45% 45% 55% 55%;background:var(--l);box-shadow:0 0 10px var(--l);margin-top:4px;animation:festive-glow 2.8s ease-in-out infinite alternate;animation-delay:var(--d)}
+.festive-lights i:before{content:'';position:absolute;top:-6px;left:2px;width:4px;height:6px;background:#42634b}
+@keyframes festive-glow{from{opacity:.55}to{opacity:1}}
+.tema-natal header>a:first-child{position:relative;display:block}
+.tema-natal .festive-hat{display:block;position:absolute;width:48px;height:34px;left:-8px;top:-10px;transform:rotate(-17deg);pointer-events:none}
+.tema-natal .festive-snow{display:block;position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:2}
+.festive-snow i{position:absolute;left:var(--x);top:-30px;font-style:normal;font-size:var(--s);color:#fff;opacity:.22;animation:festive-fall var(--t) linear infinite;animation-delay:var(--d)}
+@keyframes festive-fall{to{transform:translate(35px,calc(100vh + 60px)) rotate(180deg)}}
+.tema-natal #produtos .produto{border-color:#385440;background:#151b17}
+.tema-natal #produtos .produto:hover{border-color:#a48b4c}
+.tema-natal .nicho[data-id="natal"]{border-color:#c9a754;background:#1c3023;color:#f5d17a}
+.tema-natal .nicho[data-id="natal"][aria-pressed=true]{border-color:#00ffff;box-shadow:0 0 0 1px #00ffff;color:#00ffff}
+.tema-natal .natal-selo{background:#9e2835;color:#fff;border:1px solid #f1c76c}
+.tema-natal .natal-hero{background:radial-gradient(ellipse at top right,#204b32,#111c16 65%);border:1px solid #79683d}
+.tema-natal .natal-hero small{color:#f5d17a}
+.tema-natal .custom{background:#14271d;border:1px solid #385440}
+@media(max-width:600px){.festive-lights i:nth-child(even),.festive-snow i:nth-child(even){display:none}.tema-natal .festive-hat{width:38px;height:27px;top:-5px}}
+@media(prefers-reduced-motion:reduce){.festive-lights i{animation:none}.tema-natal .festive-snow{display:none}}
