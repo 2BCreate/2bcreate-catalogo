@@ -73,7 +73,11 @@
     "preco": 34.9,
     "descricao": "Nossa Senhora Aparecida – Escultura 3D com Porta-Vela\n\nTraga fé, paz e beleza para seu lar! Produzida em impressão 3D, esta escultura de Nossa Senhora Aparecida possui detalhes delicados, um visual elegante e espaço para uma vela. Perfeita para decorar seu cantinho de oração ou presentear alguém especial.\n\nUma linda peça que representa fé, amor e devoção! 🙏🤍",
     "destaque": true,
-    "foto": "vela-nossa-senhora-da-aparecida.webp"
+    "foto": "vela-nossa-senhora-da-aparecida.webp",
+    "nichos": [
+      "religiosos",
+      "natal"
+    ]
   },
   {
     "id": "porta-terco-nossa-senhora-aparecida",
@@ -82,7 +86,11 @@
     "preco": 29.9,
     "descricao": "Nossa Senhora Aparecida – Escultura 3D com Porta-Terço\n\nTraga fé, paz e beleza para seu lar! Produzida em impressão 3D, esta escultura de Nossa Senhora Aparecida possui um design delicado e elegante, com uma base especialmente projetada para acomodar seu terço. Perfeita para decorar seu cantinho de oração ou presentear alguém especial.\n\nUma linda peça que une beleza, fé e devoção! 🙏🤍",
     "destaque": true,
-    "foto": "porta-terco-nossa-senhora-aparecida.webp"
+    "foto": "porta-terco-nossa-senhora-aparecida.webp",
+    "nichos": [
+      "religiosos",
+      "natal"
+    ]
   },
   {
     "id": "feliz-natal-placa-3d",
