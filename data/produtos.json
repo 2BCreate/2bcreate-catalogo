@@ -104,5 +104,18 @@
       "feliz-natal-placa-3d.webp?v=326edcf",
       "feliz-natal-placa-3d-2.webp?v=7f929f1"
     ]
+  },
+  {
+    "id": "presepio-classico-reis-magos",
+    "nome": "Presépio Clássico - Reis Magos",
+    "nicho": "religiosos",
+    "nichos": [
+      "religiosos",
+      "natal"
+    ],
+    "preco": 39.9,
+    "descricao": "Presépio Natalino – Escultura 3D\n\nTraga o verdadeiro significado do Natal para seu lar! Produzido em impressão 3D, este presépio possui um design elegante e delicado, representando o nascimento de Jesus, com a Sagrada Família, os Três Reis Magos e a Estrela de Belém. Perfeito para decorar seu ambiente ou presentear alguém especial.\n\nUma linda peça que representa fé, amor e esperança, tornando seu Natal ainda mais especial! 🎄🙏",
+    "destaque": false,
+    "foto": "presepio-classico-reis-magos.webp?v=b6c2fe7"
   }
 ]
