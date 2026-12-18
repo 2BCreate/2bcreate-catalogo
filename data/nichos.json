@@ -28,5 +28,10 @@
     "id": "religiosos",
     "nome": "Religiosos",
     "icone": "🙏"
+  },
+  {
+    "id": "natal",
+    "nome": "Natal",
+    "icone": "🎄"
   }
 ]
