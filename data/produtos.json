@@ -117,5 +117,18 @@
     "descricao": "Presépio Natalino – Escultura 3D\n\nTraga o verdadeiro significado do Natal para seu lar! Produzido em impressão 3D, este presépio possui um design elegante e delicado, representando o nascimento de Jesus, com a Sagrada Família, os Três Reis Magos e a Estrela de Belém. Perfeito para decorar seu ambiente ou presentear alguém especial.\n\nUma linda peça que representa fé, amor e esperança, tornando seu Natal ainda mais especial! 🎄🙏",
     "destaque": false,
     "foto": "presepio-classico-reis-magos.webp?v=b6c2fe7"
+  },
+  {
+    "id": "presepio-sagrada-familia-minimalista",
+    "nome": "Presépio Sagrada Família - Minimalista",
+    "nicho": "religiosos",
+    "nichos": [
+      "religiosos",
+      "natal"
+    ],
+    "preco": 39.9,
+    "descricao": "Sagrada Família – Escultura 3D\n\nTraga fé, amor e harmonia para seu lar! Produzida em impressão 3D, esta escultura da Sagrada Família possui um design delicado e elegante, representando Jesus, Maria e José. Perfeita para decorar seu cantinho de oração, complementar sua decoração natalina ou presentear alguém especial.\n\nUma linda peça que simboliza a união, a proteção e o amor familiar! 🙏🤎",
+    "destaque": false,
+    "foto": "presepio-sagrada-familia-minimalista.webp?v=cf06644"
   }
 ]
